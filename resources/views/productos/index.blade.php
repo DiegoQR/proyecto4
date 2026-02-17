@@ -13,7 +13,7 @@
             <div class="flex gap-4">
                 <!-- Create Button -->
                 <a
-                    href="{{ route('productos.create') }}"
+                    href="{{ route('productos.web.create') }}"
                     class="bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 inline-flex items-center"
                 >
                     <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -73,7 +73,7 @@
                                 </td>
                                 <td class="px-6 py-4 text-sm text-center">
                                     <a
-                                        href="{{ route('productos.show', $producto->id) }}"
+                                        href="{{ route('productos.web.show', $producto->id) }}"
                                         class="inline-flex items-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500"
                                     >
                                         <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">

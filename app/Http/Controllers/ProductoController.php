@@ -35,7 +35,7 @@ class ProductoController extends Controller
     {
         $producto = Producto::findOrFail($id);
         $producto->delete();
-        return redirect()->route('productos.index')->with('success', 'Producto eliminado exitosamente');
+        return redirect()->route('productos.web.index')->with('success', 'Producto eliminado exitosamente');
     }
 
     public function store(Request $request)
@@ -48,7 +48,7 @@ class ProductoController extends Controller
         ]);
 
         Producto::create($request->all());
-        return redirect()->route('productos.index')->with('success', 'Producto creado exitosamente');
+        return redirect()->route('productos.web.index')->with('success', 'Producto creado exitosamente');
     }
 
     public function update(Request $request, $id)
@@ -62,6 +62,6 @@ class ProductoController extends Controller
 
         $producto = Producto::findOrFail($id);
         $producto->update($request->all());
-        return redirect()->route('productos.index')->with('success', 'Producto actualizado exitosamente');
+        return redirect()->route('productos.web.index')->with('success', 'Producto actualizado exitosamente');
     }
 }

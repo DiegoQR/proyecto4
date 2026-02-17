@@ -6,7 +6,7 @@
         <!-- Back Button -->
         <div class="mb-6">
             <a
-                href="{{ route('productos.index') }}"
+                href="{{ route('productos.web.index') }}"
                 class="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium transition duration-200"
             >
                 <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -25,7 +25,7 @@
             </div>
 
             <!-- Form -->
-            <form method="POST" action="{{ route('productos.update', $producto->id) }}" enctype="multipart/form-data" class="space-y-6">
+            <form method="POST" action="{{ route('productos.web.update', $producto->id) }}" enctype="multipart/form-data" class="space-y-6">
                 @csrf
                 @method('PUT')
 

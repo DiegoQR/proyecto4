@@ -6,7 +6,7 @@
         <!-- Back Button -->
         <div class="mb-6">
             <a
-                href="{{ route('productos.index') }}"
+                href="{{ route('productos.web.index') }}"
                 class="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium transition duration-200"
             >
                 <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -90,7 +90,7 @@
                     <div class="mt-8 space-y-3">
                         <!-- Edit Button -->
                         <a
-                            href="{{ route('productos.edit', $producto->id) }}"
+                            href="{{ route('productos.web.edit', $producto->id) }}"
                             class="w-full inline-flex items-center justify-center px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition duration-200 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500"
                         >
                             <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -100,7 +100,7 @@
                         </a>
 
                         <!-- Delete Button -->
-                        <form method="POST" action="{{ route('productos.destroy', $producto->id) }}" onsubmit="return confirm('¿Estás seguro de que deseas eliminar este producto?');">
+                        <form method="POST" action="{{ route('productos.web.destroy', $producto->id) }}" onsubmit="return confirm('¿Estás seguro de que deseas eliminar este producto?');">
                             @csrf
                             @method('DELETE')
                             <button
@@ -125,7 +125,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     @foreach($productosRelacionados as $relacionado)
                         <a
-                            href="{{ route('productos.show', $relacionado->id) }}"
+                            href="{{ route('productos.web.show', $relacionado->id) }}"
                             class="bg-white rounded-lg shadow hover:shadow-lg transition duration-200 overflow-hidden"
                         >
                             <div class="p-4">
